@@ -831,11 +831,4 @@ private:
 }  // namespace adaptive
 }  // namespace slam_toolbox
 
-// Backwards-compatibility alias for adaptive_costmap_2d consumers
-namespace adaptive_costmap_2d
-{
-template<int TileSize = 16>
-using SparseGrid2D = slam_toolbox::adaptive::SparseGrid2D<TileSize>;
-}  // namespace adaptive_costmap_2d
-
 #endif  // SLAM_TOOLBOX__ADAPTIVE__SPARSE_GRID_2D_HPP_

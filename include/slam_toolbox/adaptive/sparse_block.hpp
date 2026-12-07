@@ -307,11 +307,4 @@ static_assert(
 }  // namespace adaptive
 }  // namespace slam_toolbox
 
-// Backwards-compatibility alias for adaptive_costmap_2d consumers
-namespace adaptive_costmap_2d
-{
-template<int TileSize = 16>
-using SparseBlock = slam_toolbox::adaptive::SparseBlock<TileSize>;
-}  // namespace adaptive_costmap_2d
-
 #endif  // SLAM_TOOLBOX__ADAPTIVE__SPARSE_BLOCK_HPP_
